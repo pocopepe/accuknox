@@ -1,0 +1,17 @@
+[
+  {"id": 1, "title": "Pride and Prejudice", "authors": ["Jane Austen"], "year": 1813},
+  {"id": 2, "title": "Frankenstein", "authors": ["Mary Shelley"], "year": 1818},
+  {"id": 3, "title": "Moby-Dick", "authors": ["Herman Melville"], "year": 1851},
+  {"id": 4, "title": "Crime and Punishment", "authors": ["Fyodor Dostoevsky"], "year": 1866},
+  {"id": 5, "title": "Dracula", "authors": ["Bram Stoker"], "year": 1897},
+  {"id": 6, "title": "Gitanjali", "authors": ["Rabindranath Tagore"], "year": 1910},
+  {"id": 7, "title": "The Trial", "authors": ["Franz Kafka"], "year": 1925},
+  {"id": 8, "title": "The Guide", "authors": ["R. K. Narayan"], "year": 1958},
+  {"id": 9, "title": "To Kill a Mockingbird", "authors": ["Harper Lee"], "year": 1960},
+  {"id": 10, "title": "Nemesis", "authors": ["Agatha Christie"], "year": 1971},
+  {"id": 11, "title": "The C Programming Language", "authors": ["Brian Kernighan", "Dennis Ritchie"], "year": 1978},
+  {"id": 12, "title": "Midnight's Children", "authors": ["Salman Rushdie"], "year": 1981},
+  {"id": 13, "title": "Nemesis", "authors": ["Philip Roth"], "year": 2010},
+  {"id": 14, "title": "Beowulf", "authors": [], "year": null},
+  {"id": 15, "title": "", "authors": ["Nobody"], "year": 2000}
+]
