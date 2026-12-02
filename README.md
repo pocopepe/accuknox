@@ -12,3 +12,5 @@ python import_users.py   # 1.3: loads data/users.csv into users.db
 
 `books.py` and `scores.py` fetch from a small API I built and hosted on Cloudflare Workers,
 https://assignment-mock-api.avijusanjai.workers.dev. Its source is in `api`.
+
+The written answers for assignments 2 and 3 are in `Viju_Sanjai_AccuKnox_Answers.pdf`.
